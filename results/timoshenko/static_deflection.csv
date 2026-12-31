@@ -1,0 +1,5 @@
+,tip deflection [um],difference vs exact Timoshenko %
+PINN (Timoshenko),28.005996704101562,0.00041453316153017283
+FEM (Timoshenko),28.00571219258954,-0.0006013660204362559
+exact (Timoshenko),28.005880610439256,0.0
+exact (Euler-Bernoulli),26.94686867164366,-3.7813913210814953

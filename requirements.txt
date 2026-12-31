@@ -1,0 +1,6 @@
+tensorflow>=2.17,<2.23
+numpy<2.4          # TensorFlow 2.22 fails to import with the newest NumPy
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.8
+jupyter
